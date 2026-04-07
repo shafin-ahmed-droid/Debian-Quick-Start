@@ -21,5 +21,18 @@
 1. Download the script:
 
 ```bash
-git clone https://github.com/<your-username>/debian-quickstart.git
+git clone https://github.com/shafin-ahmed-droid/Debian-Quick-Start
 cd debian-quickstart
+```
+
+2. Make it executable:
+
+```bash
+chmod +x debian-quickstart.sh
+```
+
+3. Run the script
+
+```bash
+./debian-quickstart.sh
+```
