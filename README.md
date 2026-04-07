@@ -21,8 +21,8 @@
 1. Download the script:
 
 ```bash
-git clone https://github.com/shafin-ahmed-droid/Debian-Quick-Start
-cd debian-quickstart
+git clone https://github.com/shafin-ahmed-droid/Debian-Quick-Start.git
+cd Debian-Quick-Start
 ```
 
 2. Make it executable:
